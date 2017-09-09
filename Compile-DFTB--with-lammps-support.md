@@ -25,6 +25,7 @@ which will return two library files called __liblammps.a__  and  __liblammps_mpi
 
 ## 4, Compile lammps module 
 - one needs to go to example/COUPLE/fortran_dftb
+
 [qiangz@smic1 src]$ cd ../examples/COUPLE/fortran_dftb/
 
 - modify the makefile as follows
