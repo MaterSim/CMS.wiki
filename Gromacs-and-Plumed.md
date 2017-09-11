@@ -46,7 +46,9 @@ export LD_INCLUDE_PATH=$HOME/fftw-3.3.6/include:$LD_INCLUDE_PATH
 - cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/gromacs-5.1.4 -DCMAKE_PREFIX_PATH=$HOME/fftw-3.3.6:/usr/local/packages/cuda/6.5 -DCMAKE_C_COMPILER=icc -DCMAKE_CXX_COMPILER=icpc -DGMX_GPU=on -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/packages/cuda/6.5 -DGMX_MPI=on -DGMX_THREAD_MPI=off -DGMX_FFT_LIBRARY=fftw3 -DGMX_SIMD=AVX_256 -DBUILD_SHARED_LIBS=OFF -DGMX_PREFER_STATIC_LIBS=ON
 - make
 - make check
+- make install
 
+__Additional comments from supermic admin__ 
 Once make check looks good, as well as other tests with the gmx command under $HOME/gromacs-5.1.4/build/bin, I think there is no need to "make install" (it tried to make some file/directory under the system path and gave me the error of permission denied even I already specified my local directory in cmake). Instead, just add the path to your .bash_profile:
 
 - add the path to your .bash_profile: 
