@@ -79,6 +79,7 @@ OTHERLIBS = -liomp5 -lstdc++ -lpthread /home/qiangz/fftw-3.3.6/lib/libfftw3f.a
 
 - $ cd prog_dftb/
 - $ make
+
 The successful compilation will generate an executable in __src/prg_dftb/_obj_x86_64-linux-ifort/dftb+__
 
 ## 5, Run Example 
