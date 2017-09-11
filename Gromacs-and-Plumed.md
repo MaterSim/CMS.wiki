@@ -6,6 +6,9 @@ Currently Loaded Modulefiles:
 - INTEL/14.0.2
 - intel/14.0.2
 - mvapich2/2.0/INTEL-14.0.2
+- cuda/6.5
+- gcc/4.9.0
+- cmake/2.8.12/INTEL-14.0.2
 
 
 ## 2, build fftw3.3.6 with the default Intel 14.0.2 compiler
