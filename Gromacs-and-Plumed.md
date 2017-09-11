@@ -28,11 +28,11 @@ __remember to make sure your make works__
 - Add paths to .bash_profile under your $HOME, i.e. add the following lines:
 ``` makefile
 #add path to fftw 3.3.6 
-export PATH=/project/ychen64/fftw-3.3.6/bin:$PATH
-export LD_LIBRARY_PATH=/project/ychen64/fftw-3.3.6/lib:$LD_LIBRARY_PATH
-export LIBRARY_PATH=/project/ychen64/fftw-3.3.6/lib:$LIBRARY_PATH
-export PKG_CONFIG_PATH=/project/ychen64/fftw-3.3.6/lib/pkgconfig:$PKG_CONFIG_PATH
-export LD_INCLUDE_PATH=/project/ychen64/fftw-3.3.6/include:$LD_INCLUDE_PATH
+export PATH=$HOME/fftw-3.3.6/bin:$PATH
+export LD_LIBRARY_PATH=$HOME/fftw-3.3.6/lib:$LD_LIBRARY_PATH
+export LIBRARY_PATH=$HOME/fftw-3.3.6/lib:$LIBRARY_PATH
+export PKG_CONFIG_PATH=$HOME/fftw-3.3.6/lib/pkgconfig:$PKG_CONFIG_PATH
+export LD_INCLUDE_PATH=$HOME/fftw-3.3.6/include:$LD_INCLUDE_PATH
 #end
 ```
 
