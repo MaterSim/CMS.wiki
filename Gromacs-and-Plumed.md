@@ -48,7 +48,8 @@ export LD_INCLUDE_PATH=$HOME/fftw-3.3.6/include:$LD_INCLUDE_PATH
 - make check
 - make install
 
-__Additional comments from supermic admin__ 
+__Additional comments from supermic admin__：
+
 Once make check looks good, as well as other tests with the gmx command under $HOME/gromacs-5.1.4/build/bin, I think there is no need to "make install" (it tried to make some file/directory under the system path and gave me the error of permission denied even I already specified my local directory in cmake). Instead, just add the path to your .bash_profile:
 
 - add the path to your .bash_profile: 
@@ -59,8 +60,13 @@ export LIBRARY_PATH=$HOME/gromacs-5.1.4/lib:$LIBRARY_PATH
 export PKG_CONFIG_PATH=$HOME/gromacs-5.1.4/lib/pkgconfig:$PKG_CONFIG_PATH
 export LD_LIBRARY_PATH=$HOME/gromacs-5.1.4/lib:$LD_LIBRARY_PATH
 source $HOME/gromacs-5.1.4/bin/GMXRC
-```
-- 
+``` 
 
-The important thing is the installation of fftw and the cmake options in gromacs building. I will test my build more and keep you updated if I found I need correct anything.
+__Additional comments from supermic admin__:
+ 
+The important thing is the installation of fftw and the cmake options in gromacs building. 
+I will test my build more and keep you updated if I found I need correct anything.
 Please let me know if you have any questions.
+
+## Install Plumed
+## Patch Gromacs from Plumed
