@@ -94,6 +94,7 @@ The parameter set could be downloaded from http://www.dftb.org/parameters/downlo
     Prefix = "/home/qiangz/dftb+_mvapich/mio-1-1/"
 ```
 - run the test by
+
   $ mpirun -np 2 ~/dftb+_mvapich/src/prg_dftb/_obj_x86_64-linux-ifort/dftb+
 
 ## Troubleshooting
