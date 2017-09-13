@@ -13,7 +13,7 @@ Currently Loaded Modulefiles:
 
 
 ## 2, build fftw3.3.6 with the default Intel 14.0.2 compiler
-- download fftw-3.3.6-pl2.tar.gz
+- wget http://www.fftw.org/fftw-3.3.6-pl2.tar.gz
 - tar -xvzf fftw-3.3.6-pl2.tar.gz
 - cd fftw-3.3.6-pl2
 - ./configure --prefix="/HOME_Directory/fftw-3.3.6" --enable-float --enable-sse2 --enable-shared --enable-avx CC=icc CXX=icpc FC=ifort F77=ifort
