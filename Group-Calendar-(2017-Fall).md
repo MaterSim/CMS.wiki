@@ -13,7 +13,8 @@
 - http://www.physics.unlv.edu/schedules/forum.html
 
 
-## Individual meeting every week (BPB-232) 
+## Weekly Individual meeting (BPB-232)
+- Flexible (only applied to students) 
 - Richang Ren
 - Scott Fredericks
 
