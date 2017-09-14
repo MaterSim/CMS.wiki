@@ -1,4 +1,4 @@
-## Weekly Group meeting (BPB-217)
+## Weekly group meeting (BPB-217)
 - 3:00 -4:00 pm, Sept. 14, Yingkai Liu, Scott Fredericks
 - 3:00 -4:00 pm, Sept. 21, Shengcai Zhu
 
@@ -8,12 +8,12 @@
 - 11:30 am - 12:30 pm (every Wednesday, mandatory)
 - https://hipsec.unlv.edu/students-seminar/
 
-## Department Forum (BPB-217)
+## Department forum (BPB-217)
 - 3:45 - 5:00 pm (usually on Friday)
 - http://www.physics.unlv.edu/schedules/forum.html
 
 
-## Individual Meeting every week (BPB-232) 
+## Individual meeting every week (BPB-232) 
 - Richang Ren
 - Scott Fredericks
 
@@ -27,3 +27,5 @@
 - Jingyu Qu (Sept. 27)
 - Le Fang (N/A)
 - Yanling Li (N/A)
+
+Everyone is encouraged to have his/her own github page and introduce the research there.
