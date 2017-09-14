@@ -1,16 +1,27 @@
 ## Weekly Group meeting (BPB-217)
-- 3-4 pm, Sept. 14, Yingkai Liu, Scott Fredericks
-- 3-4 pm, Sept. 21, Shengcai Zhu
+- 3:00 -4:00 pm, Sept. 14, Yingkai Liu, Scott Fredericks
+- 3:00 -4:00 pm, Sept. 21, Shengcai Zhu
 
 
 
 ## Weekly HiPSEC seminar (BPB-217)
 11:30 am - 12:30 pm (every Wednesday, mandatory)
 
-## Department Forum
+## Department Forum (BPB-217)
 - 3:45 - 5:00 pm (usually on Friday)
 
 
-## Individual Meeting every week 
+## Individual Meeting every week (BPB-232) 
 - Richang Ren
 - Scott Fredericks
+
+## Zhu's Teaching Schedule (BPB-248)
+- 10:00 - 11:15 am (Tues/Thurs)
+- Lecture notes: https://github.com/qzhu2017/2017-cmp 
+- students are required to check out 
+- senior staffs are encouraged
+
+## New Members' arrival
+- Jingyu Qu (Sept. 27)
+- Le Fang (N/A)
+- Yanling Li (N/A)
