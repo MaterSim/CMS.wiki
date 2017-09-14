@@ -2,8 +2,6 @@
 - 3:00 -4:00 pm, Sept. 14, Yingkai Liu, Scott Fredericks
 - 3:00 -4:00 pm, Sept. 21, Shengcai Zhu
 
-
-
 ## Weekly HiPSEC seminar (BPB-217)
 - 11:30 am - 12:30 pm (every Wednesday, mandatory)
 - https://hipsec.unlv.edu/students-seminar/
@@ -19,7 +17,7 @@
 
 ## Weekly condensed matter coffee (BPB-250)
 - flexible schedule, usually 10-11 or 11-12 in Friday morning
-- ask Dr. Salamat to add you in the mail list. 
+- ask Dr. Salamat (ashkan.salamat@unlv.edu) to add you in the mail list. 
 
 ## Zhu's teaching schedule (BPB-248)
 - 10:00 - 11:15 am (Tues/Thurs)
