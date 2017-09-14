@@ -23,9 +23,10 @@
 - students are required to check out 
 - senior staffs are encouraged
 
-## New Members' arrival
+## New members' arrival
 - Jingyu Qu (Sept. 27)
 - Le Fang (N/A)
 - Yanling Li (N/A)
 
+## Note
 Everyone is encouraged to have his/her own github page and introduce the research there.
