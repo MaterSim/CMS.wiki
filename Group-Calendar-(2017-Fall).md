@@ -5,10 +5,12 @@
 
 
 ## Weekly HiPSEC seminar (BPB-217)
-11:30 am - 12:30 pm (every Wednesday, mandatory)
+- 11:30 am - 12:30 pm (every Wednesday, mandatory)
+- https://hipsec.unlv.edu/students-seminar/
 
 ## Department Forum (BPB-217)
 - 3:45 - 5:00 pm (usually on Friday)
+- http://www.physics.unlv.edu/schedules/forum.html
 
 
 ## Individual Meeting every week (BPB-232) 
