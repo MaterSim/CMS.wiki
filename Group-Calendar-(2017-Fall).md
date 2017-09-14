@@ -8,7 +8,7 @@
 - 11:30 am - 12:30 pm (every Wednesday, mandatory)
 - https://hipsec.unlv.edu/students-seminar/
 
-## Department forum (BPB-217)
+## Weekly department forum (BPB-217)
 - 3:45 - 5:00 pm (usually on Friday)
 - http://www.physics.unlv.edu/schedules/forum.html
 
@@ -18,7 +18,7 @@
 - Richang Ren
 - Scott Fredericks
 
-## Zhu's Teaching Schedule (BPB-248)
+## Zhu's teaching schedule (BPB-248)
 - 10:00 - 11:15 am (Tues/Thurs)
 - Lecture notes: https://github.com/qzhu2017/2017-cmp 
 - students are required to check out 
