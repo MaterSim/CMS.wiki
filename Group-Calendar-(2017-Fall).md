@@ -12,11 +12,14 @@
 - 3:45 - 5:00 pm (usually on Friday)
 - http://www.physics.unlv.edu/schedules/forum.html
 
-
 ## Weekly Individual meeting (BPB-232)
 - Flexible (only applied to students) 
 - Richang Ren
 - Scott Fredericks
+
+## Weekly condensed matter coffee (BPB-250)
+- flexible schedule, usually 10-11 or 11-12 in Friday morning
+- ask Dr. Salamat to add you in the mail list. 
 
 ## Zhu's teaching schedule (BPB-248)
 - 10:00 - 11:15 am (Tues/Thurs)
