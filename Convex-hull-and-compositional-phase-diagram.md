@@ -1,7 +1,18 @@
 This note is planned for the condensed coffee on Sept. 29, 2017 in UNLV.
 
-From time to time, we have observed numerous literature presenting convex hull like phase diagram.
+If you have any questions, please contact Qiang Zhu.
 
-Calculation of the formation energies and the convex hull
 
-The formation energy for each structure is determined with respect to the most stable structure of the pure elements. To determine the ground states of a system one needs to find, as a function of composition, the ordered compounds that have an energy lower than any other structure or any linear combination of structures that gives the proper composition. This set of ground state structures forms a convex hull, as all other structures have an energy that falls above the set of tie lines that connects the energy of the ground states. In thermodynamical terms, the convex hull represents the Gibbs free energy of the alloy at zero temperature.
+## 1, Convex hull
+From time to time, we have found numerous literature presenting convex hull like phase diagram.
+
+The formation energy for each structure is determined with respect to the most stable structure of the pure elements. To determine the ground states of a system one needs to find, as a function of composition, the ordered compounds that have an energy lower than any other structure or any linear combination of structures that gives the proper composition. This set of ground state structures forms a _convex hull_, as all other structures have an energy that falls above the set of tie lines that connects the energy of the ground states. 
+
+Thermodynamically, the convex hull represents the Gibbs free energy of the alloy at zero temperature.
+
+## 2, How we create the convex hull?
+A simple math on binary system.
+
+## 3, How we interpreter the results?
+ 
+## 4, Towards high dimension (multi-component systems)
