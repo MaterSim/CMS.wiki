@@ -1,6 +1,6 @@
 This note is planned for the condensed coffee on Sept. 29, 2017 in UNLV.
 
-If you have any questions, please contact Qiang Zhu.
+If you have any questions, please contact Qiang Zhu at qiang.zhu@unlv.edu.
 
 
 ## 1, Convex hull
@@ -10,9 +10,9 @@ The formation energy for each structure is determined with respect to the most s
 
 Thermodynamically, the convex hull represents the Gibbs free energy of the alloy at zero temperature.
 
-## 2, How we create the convex hull?
+## 2, How to create the convex hull?
 A simple math on binary system.
 
-## 3, How we interpreter the results?
+## 3, How to interpreter the results?
  
-## 4, Towards high dimension (multi-component systems)
+## 4, Towards higher dimension (multi-component systems)
