@@ -17,9 +17,11 @@ Suppose we have a binary system, say A-B. For elemental A and B, let say
 - B has -3 eV/atom. 
 - If we find a compound with stoichiometry of AB, its enthalpy is -5 eV/atom. Will it be stable?
 
+https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_1.png![Energy versus composition in a binary system]
+
 A simple way to do it is to calculate the following reaction
 A + B -> AB
-The formation enthalpy of AB is -0.5 eV/atom. Yes, it is stable!
+The formation enthalpy of AB is -5 eV/atom. Yes, it is stable!
 
 Mathematically, Let's just make 
 
