@@ -68,5 +68,28 @@ Therefore, the convex hull representation is more advantageous for the are follo
 
 
 ## 3, How to interpreter the results?
+
+I hope you know the meaning of convex hull so far. As you can see, it is very simple with only some iterative
+calculations on the formation enthalpy with different decompositions paths. 
+
+Such tricks recently become very popular in high pressure sciences and perhaps some other fields, partially
+due to the advances in computational crystal structure predictions. Thanks to these methods, nowadays one could
+purely use the computer to predict a lot of possible structures for any compounds at any arbitrary conditions.
+Therefore, it becomes really necessary to use convex hull to present the stability of massive structures.
+
+However, one has to be cautious with the interpretation of his/her results. 
+
+- It is important to note that all compounds present on the convex hull are stable. One shouldn't say compound A
+is more stable than B because it has more negative formation enthalpy relative to the elemental substances.
+
+This is really a common mistake. Such claims have been found in many papers (even in very high profile journals like PRL, JACS, Nature Chemistry). Below is an example from a paper published in Nature Chemistry 2013.
+
+Remember in our thermodynamics class, we always use the Gibbs free energy to construct the 
+phase diagram. Since the compositional space is involved in determining the stability. We are now dealing with the grand canonical ensemble, in which $G=H-TS+\muN$
+
+- Most convex hull construction are based on DFT calculations at 0 K. The reliability of results crucially depends on the choice of the reference energy(enthalpy) for the elemental substance. If one wants to check the stability of compounds like nitrides, oxides, s/he has to be cautious about the calculation of reference energy on the gas phases.
+
+- One shouldn't simply use the convex hull to exclude the presence of metastable structure. It only tells you the
+information of thermodynamics at 0 K. The metastable structures might be favored due to kinetically reasons.
  
 ## 4, Towards higher dimension (multi-component systems)
