@@ -99,3 +99,7 @@ extremes, the compounds with more concentrations of those rich chemical species 
 information of thermodynamics at 0 K. The metastable structures might be favored due to kinetically reasons.
  
 ## 4, Towards higher dimension (multi-component systems)
+So far, we only talked about the binary systems. In fact, such schemes could be easily extended to multi-component systems as well. The philosophy is still to check all possible decomposition paths among all possible known stable compounds. The only problem is that such convex hull would be no longer convenient to visualize in high dimensional space. But the results should be reliable since the mathematic foundation is obviously quite solid as
+shown above.
+
+Nevertheless, we can still do good visualization for ternary systems. Here are some nice pictures.
