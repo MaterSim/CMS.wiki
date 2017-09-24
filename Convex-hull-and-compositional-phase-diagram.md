@@ -85,7 +85,7 @@ is more stable than B because it has more negative formation enthalpy relative t
 This is really a common mistake. Such claims have been found in many papers (even in very high profile journals like PRL, JACS, Nature Chemistry). Below is an example from a paper published in Nature Chemistry 2013.
 
 Remember in our thermodynamics class, we always use the Gibbs free energy to construct the 
-phase diagram. Since the compositional space is involved in determining the stability. We are now dealing with the grand canonical ensemble, in which $G=H-TS+\muN$. For simplicity, let's skip _TS_ term since we are focusing on
+phase diagram. Since the compositional space is involved in determining the stability. We are now dealing with the grand canonical ensemble, in which *G=H-TS+uN*. For simplicity, let's skip _TS_ term since we are focusing on
 zero temperature. If you check the convex hull diagram, you will immediately find
 that we only use _H_ , where does _\muN_ term come to play. It is actually the slope of each line segment in the
 convex hull. Yes, the left and right slopes for each point gives the information about the stability range as
