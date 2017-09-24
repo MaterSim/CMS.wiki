@@ -55,6 +55,18 @@ will form a convex hull.
 
 ![A fake binary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_6.png)
 
+You might ask that we don't we just calculate the formation energy one by one and show the stability in a 
+more straight way. Yes, it is much easier to understand if we only have a few structures under consideration.
+Say, if we only consider A, AB and B above.
+
+However, it is very likely that we need to consider much more structures with different compositions.
+Therefore, the convex hull representation is more advantageous for the are following reasons:
+- 1, it gives a compact view of stability if we have many structures to check simultaneously
+- 2, it is mathematically easy to deal with. 
+
+![A fake binary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_7.png)
+
+
 ## 3, How to interpreter the results?
  
 ## 4, Towards higher dimension (multi-component systems)
