@@ -1,6 +1,7 @@
 ## Weekly group meeting (BPB-217)
 - 3:00 -4:00 pm, Sept. 14, Yingkai Liu, Scott Fredericks
 - 3:00 -4:00 pm, Sept. 21, Shengcai Zhu
+- 3:00 -4:00 pm, Sept. 28, RiChang Ren
 
 ## Weekly HiPSEC seminar (BPB-217)
 - 11:30 am - 12:30 pm (every Wednesday, mandatory)
