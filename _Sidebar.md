@@ -6,6 +6,6 @@
 
 ### Scientific topics
 - [Convex hull](https://github.com/qzhu2017/CMS/wiki/Convex-hull-and-compositional-phase-diagram)
-
+- [ASE scripts](https://github.com/qzhu2017/CMS/wiki/ASE-scripts)
 ### Schedules
 - [Group Meeting 2017 Fall](https://github.com/qzhu2017/CMS/wiki/Group-Calendar-(2017-Fall))
