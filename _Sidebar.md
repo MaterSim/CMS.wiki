@@ -1,5 +1,6 @@
 ### Computing clusters
 - [Home](https://github.com/qzhu2017/CMS/wiki/Computing-Clusters)
+- [Xsede introduction] (https://github.com/qzhu2017/CMS/wiki/XSEDE-intro-(by-Y.K.-Liu))
 - [Compile DFTB with lammps](https://github.com/qzhu2017/CMS/wiki/Compile-DFTB--with-lammps-support)
 - [Gromacs and Plumed](https://github.com/qzhu2017/CMS/wiki/Gromacs-and-Plumed)
 
