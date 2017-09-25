@@ -1,0 +1,10 @@
+ASE provides very convenient tool to manipulate the structures and convert them to different structure formats.
+Below is a python script to read the structure from gen format (used in DFTB+) and then make a 3*3*3 supercell in gen and vasp format.
+
+```python
+from ase.io import read, write
+
+struc = read('h2o.gen',format='gen')
+write('new.gen',struc*(3,3,3), format='gen')
+write('POSCAR',struc, format='vasp')
+```
