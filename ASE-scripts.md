@@ -8,3 +8,5 @@ struc = read('h2o.gen',format='gen')
 write('new.gen',struc*(3,3,3), format='gen')
 write('POSCAR',struc, format='vasp')
 ```
+ASE could handle almost all file format in the major codes. For more information, please visit the following link:
+https://wiki.fysik.dtu.dk/ase/ase/io/io.html 
