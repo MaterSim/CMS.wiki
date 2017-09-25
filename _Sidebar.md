@@ -1,4 +1,4 @@
 - Computing clusters
-[[Compilation| # Compile DFTB with lammps support]]
+[Compile DFTB with lammps support](https://github.com/qzhu2017/CMS/wiki/Compile-DFTB--with-lammps-support)
 - Scientific topics
 - Schedules
