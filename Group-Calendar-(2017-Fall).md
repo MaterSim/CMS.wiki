@@ -29,7 +29,7 @@
 ## New members' arrival
 - Jingyu Qu (Sept. 27)
 - Le Fang (N/A)
-- Yanling Li (N/A)
+- Yanling Li (Oct. 6)
 
 ## Note
 Everyone is encouraged to have his/her own github page and introduce the research there.
