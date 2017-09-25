@@ -1,4 +1,4 @@
-ASE provides very convenient tool to manipulate the structures and convert them to different structure formats.
+ASE provides very convenient tool to manipulate the structures and convert them to different file formats.
 Below is a python script to read the structure from gen format (used in DFTB+) and then make a 3*3*3 supercell in gen and vasp format.
 
 ```python
