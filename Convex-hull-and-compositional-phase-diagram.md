@@ -91,7 +91,7 @@ This is really a common mistake. Such claims have been found in many papers (eve
 Remember in our thermodynamics class, we always use the Gibbs free energy to construct the 
 phase diagram. Since the compositional space is involved in determining the stability. We are now dealing with the grand canonical ensemble, in which *G=H-TS+uN*. For simplicity, let's skip _TS_ term since we are focusing on
 zero temperature. If you check the convex hull diagram, you will immediately find
-that we only use _H_ , where does _uN_ term come to play. __It is actually the slope of each line segment in the
+that we only use _H_ , where does _uN_ term come to play? __It is actually the slope of each line segment in the
 convex hull.__ Yes, the left and right slopes for each point gives the information about the stability range as
 a function of chemical potential. Of course, one needs to to careful math since the slopes have changed when we
 make the horizontal line between the elemental substance. However, you could intuitively conclude that under the
@@ -103,7 +103,7 @@ extremes, the compounds with more concentrations of those rich chemical species 
 information of thermodynamics at 0 K. The metastable structures might be favored due to kinetically reasons.
  
 ## 4, Towards higher dimension (multi-component systems)
-So far, we only talked about the binary systems. In fact, such schemes could be easily extended to multi-component systems as well. The philosophy is still to check all possible decomposition paths among all possible known stable compounds. The only problem is that such convex hull would be no longer convenient to visualize in high dimensional space. But the results should be reliable since the mathematic foundation is obviously quite solid as
+So far, we only talked about the binary systems. In fact, such schemes could be easily extended to multi-component systems as well. The philosophy is still to check all possible decomposition paths among all possible known stable compounds. The only problem is that such convex hull would be no longer convenient to visualize in high dimensional space. But the results should be reliable since the mathematical foundation is obviously quite solid as
 shown above.
 
 Nevertheless, we can still do good visualization for ternary systems. Here are some nice pictures.
