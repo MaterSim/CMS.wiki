@@ -91,8 +91,8 @@ This is really a common mistake. Such claims have been found in many papers (eve
 Remember in our thermodynamics class, we always use the Gibbs free energy to construct the 
 phase diagram. Since the compositional space is involved in determining the stability. We are now dealing with the grand canonical ensemble, in which *G=H-TS+uN*. For simplicity, let's skip _TS_ term since we are focusing on
 zero temperature. If you check the convex hull diagram, you will immediately find
-that we only use _H_ , where does _\muN_ term come to play. It is actually the slope of each line segment in the
-convex hull. Yes, the left and right slopes for each point gives the information about the stability range as
+that we only use _H_ , where does _uN_ term come to play. __It is actually the slope of each line segment in the
+convex hull.__ Yes, the left and right slopes for each point gives the information about the stability range as
 a function of chemical potential. Of course, one needs to to careful math since the slopes have changed when we
 make the horizontal line between the elemental substance. However, you could intuitively conclude that under the
 extremes, the compounds with more concentrations of those rich chemical species will be more favorable. For instance, XeFe5 should be more favorable than XeFe3 under Fe-rich conditions. 
