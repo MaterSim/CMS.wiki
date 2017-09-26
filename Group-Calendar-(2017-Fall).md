@@ -1,7 +1,7 @@
 ## Weekly group meeting (BPB-217)
 - 3:00 -4:00 pm, Sept. 14, Yingkai Liu, Scott Fredericks
 - 3:00 -4:00 pm, Sept. 21, Shengcai Zhu
-- 3:00 -4:00 pm, Sept. 28, RiChang Ren
+- 3:00 -4:00 pm, Sept. 28, RiChang Ren, CSUN Research Fair
 
 ## Weekly HiPSEC seminar (BPB-217)
 - 11:30 am - 12:30 pm (every Wednesday, mandatory)
@@ -30,6 +30,9 @@
 - Jingyu Qu (Sept. 27)
 - Le Fang (N/A)
 - Yanling Li (Oct. 6)
+
+## Events
+- CSUN Research Fair (Oct. 12 11 am - 1 pm)
 
 ## Note
 Everyone is encouraged to have his/her own github page and introduce the research there.
