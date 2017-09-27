@@ -3,12 +3,12 @@ This note is planned for the condensed coffee on Sept. 29, 2017 in UNLV.
 If you have any questions, please contact Qiang Zhu at qiang.zhu@unlv.edu.
 
 Suggesting papers:
-1, Zhang W.W., Oganov A.R., Goncharov A.F., Zhu Q., Boulfelfel S.E., Lyakhov A.O., Stavrou E., Somayazulu M., Prakapenka V.B., Konopkova Z. (2013). 
+- 1, Zhang W.W., Oganov A.R., Goncharov A.F., Zhu Q., Boulfelfel S.E., Lyakhov A.O., Stavrou E., Somayazulu M., Prakapenka V.B., Konopkova Z. (2013). 
 Unexpected stoichiometries of stable sodium chlorides. 
 Science 342, 1502-1505.
 http://science.sciencemag.org/content/342/6165/1502
 
-2, Zhu L, Liu H, Pickard, C.J, Zou G-T, Ma Y, (2014)
+- 2, Zhu L, Liu H, Pickard, C.J, Zou G-T, Ma Y, (2014)
 Reactions of xenon with iron and nickel are predicted in the Earth's inner core
 Nature Chemistry 6, 644–648
 http://www.nature.com/nchem/journal/v6/n7/full/nchem.1925.html
