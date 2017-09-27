@@ -2,6 +2,9 @@ This note is planned for the condensed coffee on Sept. 29, 2017 in UNLV.
 
 If you have any questions, please contact Qiang Zhu at qiang.zhu@unlv.edu.
 
+Suggesting papers:
+
+
 
 ## 1, Convex hull 
 From time to time, we have found numerous literature presenting convex hull like phase diagram.
@@ -87,6 +90,8 @@ However, one has to be cautious with the interpretation of his/her results.
 is more stable than B because it has more negative formation enthalpy relative to the elemental substances.
 
 This is really a common mistake. Such claims have been found in many papers (even in very high profile journals like PRL, JACS, Nature Chemistry). Below is an example from a paper published in Nature Chemistry 2013.
+
+_Studies of the Earth's atmosphere have shown that more than 90% of the expected amount of Xe is depleted, a finding often referred to as the ‘missing Xe paradox’. Although several models for a Xe reservoir have been proposed, whether the missing Xe could be contained in the Earth's inner core has not yet been answered. The key to addressing this issue lies in the reactivity of Xe with Fe/Ni, the main constituents of the Earth's core. Here, we predict, through first-principles calculations and unbiased structure searching techniques, a chemical reaction of Xe with Fe/Ni at the temperatures and pressures found in the Earth's core. We find that, under these conditions, Xe and Fe/Ni can form intermetallic compounds, __of which XeFe3 and XeNi3 are energetically the most stable__. This shows that the Earth's inner core is a natural reservoir for Xe storage and provides a solution to the missing Xe paradox._
 
 Remember in our thermodynamics class, we always use the Gibbs free energy to construct the 
 phase diagram. Since the compositional space is involved in determining the stability. We are now dealing with the grand canonical ensemble, in which *G=H-TS+uN*. For simplicity, let's skip _TS_ term since we are focusing on
