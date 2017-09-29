@@ -32,7 +32,6 @@
 - Yanling Li (Oct. 6)
 
 ## Events
-- CSUN Research Fair (Oct. 12 11 am - 1 pm)
-
+- CSUN Research Fair, Thursday, October 12, 2017, from 11am to 1pm in the Student Union Ballroom.
 ## Note
 Everyone is encouraged to have his/her own github page and introduce the research there.
