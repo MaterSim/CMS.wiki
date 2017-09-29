@@ -117,3 +117,7 @@ Nevertheless, we can still do good visualization for ternary systems. Here are s
 Which compositions will be stable? What is the convex hull?
 
 ![A fake Ternary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_8.png)
+
+## 5, Codes
+All the pictures were made by the scripts shown in my github [CMS repo](https://github.com/qzhu2017/CMS).
+
