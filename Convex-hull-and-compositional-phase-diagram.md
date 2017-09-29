@@ -98,10 +98,7 @@ the compositional space.__
 ![A fake Ternary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_9.png)
 
 
-- Most convex hull construction are based on DFT calculations at 0 K. The reliability of results crucially depends on the choice of the reference energy(enthalpy) for the elemental substance. If one wants to check the stability of compounds like nitrides, oxides, s/he has to be cautious about the calculation of reference energy on the gas phases.
-
-
-- Most convex hull construction are based on DFT calculations at 0 K. The reliability of results crucially depends on the choice of the reference energy(enthalpy) for the elemental substance. If one wants to check the stability of compounds like nitrides, oxides, s/he has to be cautious about the calculation of reference energy on the gas phases.
+- Most convex hull construction are based on DFT calculations at 0 K. The reliability of results crucially depends on the choice of the reference energy(enthalpy) for the elemental substance. If one wants to check the stability of compounds like nitrides, oxides, s/he has to be cautious about the calculation of reference energy on the gas phases. If convex hull is made at 0 K, it might be dangerous to use it speculate the chemical stability at high temperature. 
 
 - One shouldn't simply use the convex hull to exclude the presence of metastable structure. It only tells you the
 information of thermodynamics at 0 K. The metastable structures might be favored due to kinetically reasons.
