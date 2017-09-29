@@ -60,7 +60,7 @@ If we tried to add another compound __A2B__ with a formation enthalpy of -0.8 eV
 
 ![A fake binary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_5.png)
 
-Bingo! A2B is below all possible decomposition lines. Therefore, it is a 100% stable points so far.
+__Bazinga__! A2B is below all possible decomposition lines. Therefore, it is a 100% stable points so far.
 
 Therefore, the only stability criterion is that the new compounds need to be stable towards all possible decomposition pathways between any two stable substance (in this case, they are __A+B__, __A+AB__, __AB+B__). 
 
@@ -86,10 +86,8 @@ Therefore, the convex hull representation is more advantageous for the are follo
 I hope you know the meaning of convex hull so far. As you can see, it is very simple with only some iterative
 calculations on the formation enthalpy with different decompositions paths. 
 
-Such tricks recently become very popular in high pressure sciences and perhaps some other fields, partially
-due to the advances in computational crystal structure predictions. Thanks to these methods, nowadays one could
-purely use the computer to predict a lot of possible structures for any compounds at any arbitrary conditions.
-Therefore, it becomes really necessary to use convex hull to present the stability of massive structures.
+Such tricks recently become very popular in high pressure sciences and perhaps some other fields as well, mainly
+driven by the advances in computational crystal structure predictions and high-throughput calculations. Thanks to these methods, nowadays one could purely use the computer to predict a lot of possible structures for any compounds at any arbitrary conditions. Therefore, it becomes really necessary to use convex hull to present the stability of massive structures.
 
 However, one has to be cautious with the interpretation of his/her results. 
 
