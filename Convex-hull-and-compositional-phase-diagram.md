@@ -122,7 +122,7 @@ Nevertheless, we can still do good visualization for ternary systems. Here are s
 - __A__: 0 eV/atom, 
 - __B__: 0 eV/atom. 
 - __C__: 0 eV/atom. 
-- __ABC_: -0.2 eV/atom
+- __ABC__: -0.2 eV/atom
 - __AB2C3__: -0.4 eV/atom
 - __ABC2__ : -0.6 eV/atom
 - __A3B2C__: -0.5 eV/atom
