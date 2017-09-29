@@ -118,4 +118,13 @@ information of thermodynamics at 0 K. The metastable structures might be favored
 So far, we only talked about the binary systems. In fact, such schemes could be easily extended to multi-component systems as well. The philosophy is still to check all possible decomposition paths among all possible known stable compounds. The only problem is that such convex hull would be no longer convenient to visualize in high dimensional space. But the results should be reliable since the mathematical foundation is obviously quite solid as
 shown above.
 
-Nevertheless, we can still do good visualization for ternary systems. Here are some nice pictures. (to add)
+Nevertheless, we can still do good visualization for ternary systems. Here are some nice pictures.
+- __A__: 0 eV/atom, 
+- __B__: 0 eV/atom. 
+- __C__: 0 eV/atom. 
+- __ABC_: -0.2 eV/atom
+- __AB2C3__: -0.4 eV/atom
+- __ABC2__ : -0.6 eV/atom
+- __A3B2C__: -0.5 eV/atom
+
+Which compositions will be stable? What is the convex hull?
