@@ -2,17 +2,6 @@ This note is planned for the condensed coffee on Sept. 29, 2017 in UNLV.
 
 If you have any questions, please contact Qiang Zhu at qiang.zhu@unlv.edu.
 
-Suggesting papers:
-- 1, Zhang W.W., Oganov A.R., Goncharov A.F., Zhu Q., Boulfelfel S.E., Lyakhov A.O., Stavrou E., Somayazulu M., Prakapenka V.B., Konopkova Z. (2013). 
-Unexpected stoichiometries of stable sodium chlorides. 
-Science 342, 1502-1505.
-http://science.sciencemag.org/content/342/6165/1502
-
-- 2, Zhu L, Liu H, Pickard, C.J, Zou G-T, Ma Y, (2014)
-Reactions of xenon with iron and nickel are predicted in the Earth's inner core
-Nature Chemistry 6, 644–648
-http://www.nature.com/nchem/journal/v6/n7/full/nchem.1925.html
-
 ## 1, Convex hull 
 From time to time, we have found numerous literature presenting convex hull like phase diagram.
 
@@ -94,18 +83,23 @@ However, one has to be cautious with the interpretation of his/her results.
 - It is important to note that all compounds present on the convex hull are stable. One shouldn't say compound A
 is more stable than B because it has more negative formation enthalpy relative to the elemental substances.
 
-This is really a common mistake. Such claims have been found in many papers (even in very high profile journals like PRL, JACS, Nature Chemistry). Below is an example from a paper published in Nature Chemistry 2014 by Zhu et al.
-
-_Studies of the Earth's atmosphere have shown that more than 90% of the expected amount of Xe is depleted, a finding often referred to as the ‘missing Xe paradox’. Although several models for a Xe reservoir have been proposed, whether the missing Xe could be contained in the Earth's inner core has not yet been answered. The key to addressing this issue lies in the reactivity of Xe with Fe/Ni, the main constituents of the Earth's core. Here, we predict, through first-principles calculations and unbiased structure searching techniques, a chemical reaction of Xe with Fe/Ni at the temperatures and pressures found in the Earth's core. We find that, under these conditions, Xe and Fe/Ni can form intermetallic compounds, __of which XeFe3 and XeNi3 are energetically the most stable__. This shows that the Earth's inner core is a natural reservoir for Xe storage and provides a solution to the missing Xe paradox._
-
-Remember in our thermodynamics class, we always use the Gibbs free energy to construct the 
-phase diagram. Since the compositional space is involved in determining the stability. We are now dealing with the grand canonical ensemble, in which *G=H-TS+uN*. For simplicity, let's skip _TS_ term since we are focusing on
-zero temperature. If you check the convex hull diagram, you will immediately find
-that we only use _H_ , where does _uN_ term come to play? __It is actually the slope of each line segment in the
+This is really a common mistake. Such claims have been found in many papers Remember in our thermodynamics class, we always use the Gibbs free energy to construct the phase diagram. 
+Since the compositional space is involved in determining the stability. 
+We are now dealing with the grand canonical ensemble, in which *G=H-TS+uN*. For simplicity, let's skip _TS_ term since we are focusing on zero temperature. 
+If you check the convex hull diagram, you will immediately find that we only use _H_ , 
+where does _uN_ term come to play? __It is actually the slope of each line segment in the
 convex hull.__ Yes, the left and right slopes for each point gives the information about the stability range as
 a function of chemical potential. Of course, one needs to to careful math since the slopes have changed when we
 make the horizontal line between the elemental substance. However, you could intuitively conclude that under the
-extremes, the compounds with more concentrations of those rich chemical species will be more favorable. For instance, XeFe5 should be more favorable than XeFe3 under Fe-rich conditions. 
+extremes, the compounds with more concentrations of those rich chemical species will be more favorable. 
+So chemical stability also depends on the initial compositional condition. __Convex hull does nothing else but split
+the compositional space.__ 
+
+![A fake Ternary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_9.png)
+
+
+- Most convex hull construction are based on DFT calculations at 0 K. The reliability of results crucially depends on the choice of the reference energy(enthalpy) for the elemental substance. If one wants to check the stability of compounds like nitrides, oxides, s/he has to be cautious about the calculation of reference energy on the gas phases.
+
 
 - Most convex hull construction are based on DFT calculations at 0 K. The reliability of results crucially depends on the choice of the reference energy(enthalpy) for the elemental substance. If one wants to check the stability of compounds like nitrides, oxides, s/he has to be cautious about the calculation of reference energy on the gas phases.
 
