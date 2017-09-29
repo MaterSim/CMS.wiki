@@ -128,3 +128,4 @@ Nevertheless, we can still do good visualization for ternary systems. Here are s
 - __A3B2C__: -0.5 eV/atom
 
 Which compositions will be stable? What is the convex hull?
+![A fake Ternary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_8.png)
