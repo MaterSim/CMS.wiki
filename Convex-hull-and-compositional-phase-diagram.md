@@ -1,6 +1,4 @@
-This note is planned for the condensed coffee on Sept. 29, 2017 in UNLV.
-
-If you have any questions, please contact Qiang Zhu at qiang.zhu@unlv.edu.
+This note is originally planned for the condensed coffee on Sept. 29, 2017 in UNLV, but is subjected to undergo a few revisions. If you have any questions, please contact Qiang Zhu at qiang.zhu@unlv.edu.
 
 ## 1, Convex hull 
 From time to time, we have found numerous literature presenting convex hull like phase diagram.
