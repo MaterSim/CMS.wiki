@@ -93,7 +93,7 @@ a function of chemical potential. Of course, one needs to to careful math since 
 make the horizontal line between the elemental substance. However, you could intuitively conclude that under the
 extremes, the compounds with more concentrations of those rich chemical species will be more favorable. 
 So chemical stability also depends on the initial compositional condition. __Convex hull does nothing else but split
-the compositional space.__ 
+the compositional space according to the chemical potential.__ For instance, if the systems contains A4B composition, the most favorable thermodynamic equilibrium would be A+A2B. In this case, AB is not favorable at all, even though it appears to be the "ground state" by the formation enthalpy as shown in many literature! 
 
 ![A fake Ternary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_9.png)
 
