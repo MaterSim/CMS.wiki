@@ -68,7 +68,7 @@ Therefore, the convex hull representation is more advantageous for the are follo
 ![A fake binary system](https://github.com/qzhu2017/CMS/blob/master/img/convex_hull_7.png)
 
 
-## 3, How to interpreter the results?
+## 3, How to interpret the results?
 
 I hope you know the meaning of convex hull so far. As you can see, it is very simple with only some iterative
 calculations on the formation enthalpy with different decompositions paths. 
