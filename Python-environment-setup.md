@@ -17,4 +17,6 @@ $ conda install --channel matsci pymatgen
 ```
 
 ## ase
+```
 $ conda install -c jochym python-ase
+```
