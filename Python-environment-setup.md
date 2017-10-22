@@ -1,3 +1,4 @@
+
 ## Conda
 Download and install the version of conda for your operating system from http://conda.pydata.org/miniconda.html. 
 ```
@@ -11,10 +12,6 @@ $ bash Miniconda3-latest-MacOSX-x86_64.sh
 $ bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-## glibc
-This is a very annoying issue if you work with old centOS distribution.
-
-
 ## pymatgen
 ```
 $ conda install --channel matsci pymatgen
@@ -24,3 +21,31 @@ $ conda install --channel matsci pymatgen
 ```
 $ conda install -c jochym python-ase
 ```
+
+## glibc
+This is a very annoying issue if you work with old centOS distribution. 
+Unfortunately, a lot of supercomputing clusters are still using this old centOS version.
+One cannot update glibc on Centos 6 safely. However you can install 2.14 alongside 2.12 easily, then use it to compile projects etc. Here is how:
+
+```
+mkdir ~/glibc_install; cd ~/glibc_install 
+
+wget http://ftp.gnu.org/gnu/glibc/glibc-2.14.tar.gz
+
+tar zxvf glibc-2.14.tar.gz
+
+cd glibc-2.14
+
+mkdir build
+
+cd build
+
+../configure --prefix=/opt/glibc-2.14
+
+make -j4
+
+sudo make install
+
+export LD_LIBRARY_PATH=/opt/glibc-2.14/lib
+```
+
