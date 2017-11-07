@@ -14,7 +14,7 @@ $ bash Miniconda3-latest-Linux-x86_64.sh
 
 ## pymatgen
 ```
-$ conda install --channel matsci pymatgen
+$ conda install -c matsci pymatgen
 ```
 
 ## ase
@@ -49,3 +49,10 @@ sudo make install
 export LD_LIBRARY_PATH=/opt/glibc-2.14/lib
 ```
 
+## slow installation from China
+Conda installation might be very slow in China. In this case, one could use the mirror provided from the following website
+```
+conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
+conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
+conda config --set show_channel_urls yes
+```
