@@ -20,7 +20,6 @@ Sometimes, one might wants to cut the crystal structure along some direction and
 Below is an example of doing so.
 ```python
 from ase.io import read, write
-from ase import Atoms
 from ase import geometry
 from ase.build.supercells import make_supercell
 import numpy as np
