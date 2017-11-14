@@ -21,6 +21,10 @@ $ conda install -c matsci pymatgen
 ```
 $ conda install -c jochym python-ase
 ```
+or
+```
+$ pip install --upgrade --user ase
+```
 
 ## glibc
 This is a very annoying issue if you work with old centOS distribution. 
