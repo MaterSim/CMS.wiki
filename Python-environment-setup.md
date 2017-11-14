@@ -56,3 +56,4 @@ conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/m
 conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
 conda config --set show_channel_urls yes
 ```
+More instructions could be found [here](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)
