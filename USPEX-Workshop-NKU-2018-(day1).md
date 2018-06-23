@@ -170,15 +170,18 @@ EX21-META_MgO_gulp: Evolutionary metadynamics, with GULP code and Buckingham pot
 EX22-GEM_MgO_gulp: Generalized evolutionary metadynamics, with GULP code and Buckingham potentials. Starting structure is of rocksalt type, with 8 atoms/cell, the calculation is allowed to increase system size up to 16 atoms/cell, and generalized evolutionary metadynamics (GEM) finds a number of low-energy structures and structural relations.
 
 ```
+[USPEX01@master USPEX_Examples]$ mkdir Ex02
+[USPEX01@master USPEX_Examples]$ cd Ex02/
+[USPEX01@master Ex02]$ USPEX -c 2
 
-# Step1: create a new folder for example 2
-[dnnsm2015-29@thor ~]$ cd ~ && mkdir EX02 && cd EX02
-# Step2: copy the files to folder EX02
-[dnnsm2015-29@thor ~/EX02$ USPEX -c 2
-# Step3: execute example 2
-[dnnsm2015-29@thor ~/EX02$  USPEX -r
+EX02-3D_MgAl2O4_gulp: MgAl2O4 (28 atoms/cell) at 100 GPa pressure. Variable-cell calculation using Buckingham potentials, GULP code. This example has direct bearing on the physics of the Earth's interior.
 
-To run a serial job without a job batch system, we should change the following parameters in the INPUT.txt below:
+EX02-3D_MgAl2O4_gulp example copied to the current directory.
+[USPEX01@master Ex02]$ USPEX -r
+
+```
+
+To run a serial job without a job batch system, we should change the following parameters in the **INPUT.txt** below:
 ```
 0 : whichCluster
 1 : numParallelCalcs
