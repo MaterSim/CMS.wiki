@@ -170,6 +170,8 @@ EX21-META_MgO_gulp: Evolutionary metadynamics, with GULP code and Buckingham pot
 EX22-GEM_MgO_gulp: Generalized evolutionary metadynamics, with GULP code and Buckingham potentials. Starting structure is of rocksalt type, with 8 atoms/cell, the calculation is allowed to increase system size up to 16 atoms/cell, and generalized evolutionary metadynamics (GEM) finds a number of low-energy structures and structural relations.
 
 ```
+
+```
 [USPEX01@master USPEX_Examples]$ mkdir Ex02
 [USPEX01@master USPEX_Examples]$ cd Ex02/
 [USPEX01@master Ex02]$ USPEX -c 2
@@ -192,3 +194,7 @@ In INPUT.txt, we have set the gulp running command:
 % commandExecutable
 gulp < input > output 
 ```
+
+# Homework: USPEX installation (USPEX manual)
+2.6: How to run USPEX
+2.7: Running USPEX examples: a mini-tutorial
