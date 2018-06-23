@@ -195,6 +195,6 @@ In INPUT.txt, we have set the gulp running command:
 gulp < input > output 
 ```
 
-# Homework: USPEX installation (USPEX manual)
+# Homework: USPEX installation (manual)
 * 2.6: How to run USPEX
 * 2.7: Running USPEX examples: a mini-tutorial
