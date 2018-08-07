@@ -1,11 +1,12 @@
 This page documents the compilation of FHI-aims in [Xsede-Stampede2](https://portal.tacc.utexas.edu/user-guides/stampede2)
 
+## 0, source code
+**fhi-aims.171221_1.tar** (released on February 10, 2018)
+
 ## 1, load the proper modules in supermic
 Currently Loaded Modulefiles:
-- INTEL/14.0.2
-- intel/14.0.2
-- mvapich2/2.0/INTEL-14.0.2
-
+- impi/17.0.3     
+- intel/17.0.4
 
 ## 2, Compile lammps
 - download the most recent version of lammps (lammps-11Aug17) from http://lammps.sandia.gov/download.html 
