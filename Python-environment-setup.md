@@ -53,6 +53,11 @@ sudo make install
 export LD_LIBRARY_PATH=/opt/glibc-2.14/lib
 ```
 
+## Another way to work around glibc issue
+
+It is highly recommended to compile python from the source code, instead of Conda.
+
+
 ## slow installation from China
 Conda installation might be very slow in China. In this case, one could use the mirror provided from the following website
 ```
