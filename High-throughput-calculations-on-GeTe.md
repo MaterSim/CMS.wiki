@@ -1,4 +1,4 @@
-# Path
+# File location
 ```
 [zhuqiang@mgt02 GeTe_HT_QZ]$ pwd
 /share/home/zhuqiang/GeTe_HT_QZ
