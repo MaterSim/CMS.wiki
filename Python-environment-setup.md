@@ -55,7 +55,16 @@ export LD_LIBRARY_PATH=/opt/glibc-2.14/lib
 
 ## Another way to work around glibc issue
 
-It is highly recommended to compile python from the source code, instead of Conda.
+It is highly recommended to compile python from the source code, instead of Conda. 
+```
+$ wget https://www.python.org/ftp/python/3.5.6/Python-3.5.6.tgz
+$ tar -xf Python-3.5.6.tgz
+$ cd Python-3.5.6
+$ ./configure --prefix= /folder address/
+$ make
+$ make test
+$ make install
+```
 
 
 ## slow installation from China
