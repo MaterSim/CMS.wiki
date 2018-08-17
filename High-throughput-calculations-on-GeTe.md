@@ -87,8 +87,25 @@ vasp error in  005-Ac1At1
 /share/home/zhuqiang/pkgs/lib/python3.5/site-packages/pymatgen/io/vasp/outputs.py:878: UserWarning: No POTCAR file with matching TITEL fields was found in /share/home/zhuqiang/GeTe_HT_QZ/006-Ac1Au1
   " was found in {}".format(os.path.abspath(p)))
 ```
+In the end, it will return a nice table as follows:
+```
++-----+---------------+---------------+-----------+----------------+
+|     |   E_formation | Space group   | formula   |   E_above_hull |
+|-----+---------------+---------------+-----------+----------------|
+|  54 |    -2.16192   | R3m           | AcS       |      0         |
+|  53 |    -1.67775   | R3m           | AcSe      |      0         |
+|  44 |    -1.38246   | R3m           | AcP       |      0         |
+|   2 |    -1.37296   | R3m           | AcAs      |      0         |
+|  60 |    -1.29821   | R3m           | AcTe      |      0         |
+|  51 |    -1.07499   | R3m           | AcSb      |      0         |
+|  45 |    -1.02364   | R3m           | AcPt      |      0         |
+|   7 |    -0.853848  | R3m           | AcBi      |      0         |
+|  43 |    -0.64343   | R3m           | AcPd      |      0         |
+|   3 |    -0.594642  | R3m           | AcAu      |      0         |
+|  49 |    -0.481285  | R3m           | AcRh      |      0         |
+```
 
-**Tip: you must run it with python3 command**
+**Tip: one needs to be patient as there are thousands of data entries to be processed**
 This command will automatically 
 - read the structure and energy information from vasprun.xml file
 - check the stability by calculation two quantities (E_formation and E_hull). A stable structure should have E_hull = 0. The smaller the value is, the structure is more stable.
