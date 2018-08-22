@@ -1,5 +1,5 @@
 
-## Conda
+# Conda
 Download and install the version of conda for your operating system from http://conda.pydata.org/miniconda.html. 
 ```
 $ wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
@@ -53,7 +53,18 @@ sudo make install
 export LD_LIBRARY_PATH=/opt/glibc-2.14/lib
 ```
 
-## Another way to work around glibc issue
+
+## slow installation from China
+Conda installation might be very slow in China. In this case, one could use the mirror provided from the following website
+```
+conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
+conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
+conda config --set show_channel_urls yes
+```
+More instructions could be found [here](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)
+
+
+# Another way to work around glibc issue
 
 It is highly recommended to compile python from the source code, instead of Conda. 
 ```
@@ -65,13 +76,3 @@ $ make
 $ make test
 $ make install
 ```
-
-
-## slow installation from China
-Conda installation might be very slow in China. In this case, one could use the mirror provided from the following website
-```
-conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main/
-conda config --add channels https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free/
-conda config --set show_channel_urls yes
-```
-More instructions could be found [here](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)
