@@ -53,6 +53,7 @@ This command will
 
 # Run calculation in the computing node.
 It is always better to run the calculation in the computing node via job scheduler.
+```
 [zhuqiang@mgt02 GeTe_HT_QZ]$ cat myrun 
 #!/bin/bash
 #BSUB -q normal
@@ -64,6 +65,7 @@ It is always better to run the calculation in the computing node via job schedul
 export OMP_NUM_THREADS=1
 python3 run-calc-multi.py -f all.vasp # just copy the command here.
 [zhuqiang@mgt02 GeTe_HT_QZ]$ bsub < myrun 
+```
 
 # Analysis
 While the calculation is running, you can always check the stability for the structures have been calculated.
