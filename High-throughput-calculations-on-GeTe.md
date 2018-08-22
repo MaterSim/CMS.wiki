@@ -108,6 +108,7 @@ In the end, it will return a nice table as follows:
 ```
 
 **Tip: one needs to be patient as there are thousands of data entries to be processed**
+
 This command will automatically 
 - read the structure and energy information from vasprun.xml file
 - check the stability by calculation two quantities (E_formation and E_hull, **both are in eV/atom**). A stable structure should have E_hull = 0. The smaller the value is, the structure is more stable.
