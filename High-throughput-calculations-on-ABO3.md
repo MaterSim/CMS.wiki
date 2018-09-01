@@ -1,5 +1,5 @@
 
-# Input scripts:
+# Input scripts
  - substitute.py (perform chemical substitution on A and B sites)
  - run-calc-multi.py (automated calculation for all structures from the input file)
  - make_table.py (output the properties for each structure)
