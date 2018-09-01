@@ -48,7 +48,7 @@ This command will
 # Step 3, Run calculation in the computing node.
 It is always better to run the calculation in the computing node via job scheduler.
 ```
-[zhuqiang@mgt02 GeTe_HT_QZ]$ cat myrun 
+$ cat myrun 
 #!/bin/bash
 #BSUB -q normal
 #BSUB -o out%J.txt
