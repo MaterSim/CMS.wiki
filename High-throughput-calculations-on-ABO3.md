@@ -58,13 +58,13 @@ It is always better to run the calculation in the computing node via job schedul
 #BSUB -R "span[ptile=16]"
 export OMP_NUM_THREADS=1
 python3 run-calc-multi.py -f all.vasp # just copy the command here.
-[zhuqiang@mgt02 GeTe_HT_QZ]$ bsub < myrun 
+$ bsub < myrun 
 ```
 
 # Step 4, Analysis
 While the calculation is running, you can always check the stability for the structures have been calculated.
 ```
-[zhuqiang@mgt02 GeTe_HT_QZ]$ python3 make_table.py 
+$ python3 make_table.py 
 ```
 
 In the end, it will return a nice table as follows:
