@@ -1,5 +1,7 @@
 # Programming
 
+[Quick start on linux](https://cvw.cac.cornell.edu/Linux/default)
+
 Xsede offers two excellent tutorials on Python programming.
 * [Python intro](https://cvw.cac.cornell.edu/pythonintro/): for the beginners 
 * [High performance Python](https://cvw.cac.cornell.edu/python/default): for the advanced users
