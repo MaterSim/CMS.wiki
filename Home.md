@@ -6,6 +6,8 @@ Welcome to the CMS wiki!
 - [Gromacs and Plumed](https://github.com/qzhu2017/CMS/wiki/Gromacs-and-Plumed)
 - [Customized Python](https://github.com/qzhu2017/CMS/wiki/Python-environment-setup)
 - [Customized lammps for 2D ice](https://github.com/qzhu2017/CMS/wiki/Lammps-simulation-for-2D-ICE)
+- [Git connection from SSH](https://github.com/qzhu2017/CMS/wiki/Using-GitHub-from-SSH-login)
+
 
 ### Scientific topics
 - [Convex hull](https://github.com/qzhu2017/CMS/wiki/Convex-hull-and-compositional-phase-diagram)
