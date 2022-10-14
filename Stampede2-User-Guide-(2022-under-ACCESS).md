@@ -2,4 +2,4 @@ Stampede2 is one of the Texas Advanced Computing Center (TACC), University of Te
 
 ## **1. Logging into Stampede2**
 
-**Create an account**: you will first need to create an ACCESS portal account here: [ACCESS User Registration](https://identity.access-ci.org/new-user) If you already have an XSEDE or ACCESS account, please do not create another one. Select the “ACCESS CI (XSEDE)” identity provider to log on using your existing XSEDE/ACCESS account.
+**Create an account**: you will first need to create an ACCESS portal account here: [ACCESS User Registration](https://identity.access-ci.org/new-user). If you already have an XSEDE or ACCESS account, please do not create another one. Select the “ACCESS CI (XSEDE)” identity provider to log on using your existing XSEDE/ACCESS account.
