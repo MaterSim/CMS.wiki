@@ -2,5 +2,28 @@ Stampede2 is one of the Texas Advanced Computing Center (TACC), the University o
 
 ## **1. Logging into Stampede2**
 
-**Create an account**: you will first need to create an ACCESS portal account here: [ACCESS User Registration](https://identity.access-ci.org/new-user). If you already have an XSEDE or ACCESS account, please do not create another one. Select the “ACCESS CI (XSEDE)” identity provider to log on using your existing XSEDE/ACCESS account.
+### **Create an account** 
+
+You will first need to create an ACCESS portal account here: [ACCESS User Registration](https://identity.access-ci.org/new-user). If you already have an XSEDE or ACCESS account, please do not create another one. Select the “ACCESS CI (XSEDE)” identity provider to log on using your existing XSEDE/ACCESS account.
+
+..
+...
+...
+
+
+
+## **2. Using Stampede2**
+
+Stampede2 nodes run Red Hat Enterprise Linux 7. Regardless of your research workflow, you'll need to master Linux basics and a Linux-based text editor _(e.g. emacs, nano, gedit, or vi/vim)_ to use the system properly.
+
+### *Configuring your account*
+
+The default login shell for your user account is Bash. To determine your current login shell, execute:
+
+>  `$ echo $SHELL`
+
+If you'd like to change your login shell to _csh, sh, tcsh,_ or _zsh,_ submit a ticket through the [TACC User Portal](http://portal.tacc.utexas.edu/). The "chsh" ("change shell") command will not work on TACC systems.
+
+
+
 
