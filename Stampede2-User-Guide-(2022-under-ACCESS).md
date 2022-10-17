@@ -18,6 +18,8 @@ Stampede2 nodes run Red Hat Enterprise Linux 7. Regardless of your research work
 
 ## Configuring your account
 
+### Shell
+
 The default login shell for your user account is Bash. To determine your current login shell, execute:
 
 >  `$ echo $SHELL`
@@ -43,6 +45,10 @@ TACC's _ sanitytool_ module loads an account-level diagnostic package that detec
 Execute "`module help sanitytool`" for more information.
 
 ## Accessing the Compute Nodes
+
+You connect to Stampede2 through one of four "front-end" login nodes. The login nodes are shared resources: at any given time, there are many users logged into each of these login nodes, each preparing to access the "back-end" compute nodes. What you do on the login nodes affects other users directly because you are competing for the same memory and processing power. This is the reason you should not run your applications on the login nodes or otherwise abuse them. Think of the login nodes as a prep area where you can manage files and compile code before accessing the compute nodes to perform research computations. (See figure below) 
+![Figure 1. Login and compute node](https://user-images.githubusercontent.com/111672024/196072396-95237765-a943-4e6c-aba6-06c64fd8687f.jpg)
+
 
 
 
