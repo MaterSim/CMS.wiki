@@ -50,7 +50,15 @@ You connect to Stampede2 through one of four "front-end" login nodes. The login 
 ![Figure 1. Login and compute node](https://user-images.githubusercontent.com/111672024/196072396-95237765-a943-4e6c-aba6-06c64fd8687f.jpg)  
  [Figure 1. Login and compute node](https://user-images.githubusercontent.com/111672024/196072396-95237765-a943-4e6c-aba6-06c64fd8687f.jpg)
 
-You can use your command-line prompt, or the "`hostname`" command, to tell you whether you are on a login node or a compute node.
+You can use your command-line prompt, or the "`hostname`" command, to tell you whether you are on a login node or a compute node. The default prompt, or any custom prompt containing "`\h`", displays the short form of the hostname (_e.g. c401-064_). The hostname for a Stampede2 login node begins with the string "login" (_e.g. login2.stampede2.tacc.utexas.edu_), while compute node hostnames begin with the character "c" (_e.g. c401-064.stampede2.tacc.utexas.edu_)
+
+There are three basic ways to access the compute nodes:
+
+1. Submit a batch job using the `sbatch` command
+
+2. Begin an interactive session using `idev` or `srun`
+
+3. Begin an interactive session using `ssh`
 
 
 
