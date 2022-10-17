@@ -1,6 +1,6 @@
 Stampede2 is one of the Texas Advanced Computing Center (TACC), the University of Texas at Austin's flagship supercomputers. Stampede2 entered full production in the Fall of 2017 as an 18-petaflop national resource that builds on the successes of the original Stampede system it replaces. The first phase of the Stampede2 rollout featured the second generation of processors based on Intel's Many Integrated Core (MIC) architecture. Stampede2's 4,200 Knights Landing (KNL) nodes represent a radical break with the first-generation Knights Corner (KNC) MIC coprocessor. Unlike the legacy KNC, a Stampede2 KNL is not a coprocessor: each 68-core KNL is a stand-alone, self-booting processor that is the sole processor in its node. Phase 2 added to Stampede2 a total of 1,736 Intel Xeon Skylake (SKX) nodes. The final phase of Stampede2 features the replacement of 448 KNL nodes with 224 Ice Lake nodes. You may find useful information about Stapede2 in [[Stampede2 User Guide](https://portal.tacc.utexas.edu/user-guides/stampede2)]
 
-## **1. Logging into Stampede2**
+# **1. Logging into Stampede2**
 
 ### **Create an account** 
 
@@ -12,18 +12,37 @@ You will first need to create an ACCESS portal account here: [ACCESS User Regist
 
 
 
-## **2. Using Stampede2**
+#  **2. Using Stampede2**
 
 Stampede2 nodes run Red Hat Enterprise Linux 7. Regardless of your research workflow, you'll need to master Linux basics and a Linux-based text editor _(e.g. emacs, nano, gedit, or vi/vim)_ to use the system properly.
 
-### *Configuring your account*
+## Configuring your account
 
 The default login shell for your user account is Bash. To determine your current login shell, execute:
 
 >  `$ echo $SHELL`
 
-If you'd like to change your login shell to _csh, sh, tcsh,_ or _zsh,_ submit a ticket through the [TACC User Portal](http://portal.tacc.utexas.edu/). The "chsh" ("change shell") command will not work on TACC systems.
+If you'd like to change your login shell to _csh, sh, tcsh,_ or _zsh,_ submit a ticket through the [TACC User Portal](http://portal.tacc.utexas.edu/). The "`chsh`" ("change shell") command will not work on TACC systems. When you start a shell on Stampede2, system-level startup files initialize your account-level environment and aliases before the system sources your own user-level startup scripts. You can use these startup scripts to customize your shell by defining your own environment variables, aliases, and functions. These scripts _(e.g. .profile and .bashrc)_ are generally hidden files: so-called dotfiles that begin with a period, visible when you execute: "`ls -a`". 
 
+For more information see the [Bash Users' Startup Files: Quick Start Guide](https://portal.tacc.utexas.edu/tutorials/bashquickstart) that explain shell startup. To recover the originals that appear in a newly created account, execute "`/usr/local/startup_scripts/install_default_scripts`".
+
+### Environment Variables
+
+Your environment includes the environment variables and functions defined in your current shell: those initialized by the system, those you define or modify in your account-level startup scripts, and those defined or modified by the modules that you load to configure your software environment. Use `export` (in Bash) or `setenv` (in csh) to define an environment variable.
+
+Execute the "`env`" command to see the environment variables that define the way your shell and child shells behave.
+
+### Account-Level Diagnostics
+
+TACC's _ sanitytool_ module loads an account-level diagnostic package that detects common account-level issues and often walks you through the fixes.  You should certainly run the package's sanitycheck utility when you encounter unexpected behavior.  To run _sanitytool_'s account-level diagnostics, execute the following commands:
+
+> `login1$ module load sanitytool`
+
+> `login1$ sanitycheck`
+
+Execute "`module help sanitytool`" for more information.
+
+## Accessing the Compute Nodes
 
 
 
